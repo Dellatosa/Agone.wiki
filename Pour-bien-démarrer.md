@@ -31,6 +31,8 @@ L'icône de dé provoque un jet pour la caractéristique concernée et affiche l
 
 Le bas de la feuille est divisé en six onglets distincts : `Compétences`, `Combat`, `Magie`, `Avantages/Défauts`, `Equipement` et `Historique`.
 
+### Compétences
+
 L'onglet `Compétences` propose la liste de des compétences organisées par famille (Epreuves, Maraude, Société, Savoir et Occulte). Le rang des compétences ne se saisie pas directement dans l'onglet. En face de chaque famille, une icône permet d'ouvrir une fenêtre de saisie.  
 ![Saisie compétences](https://imgur.com/PvRgI0E.png)  
 En plus du rang chaque `Compétence`, vous pourrez éventuellement renseigner d'autres informations comme son `Domaine`, une éventuelle `Spécialisation` ou bien encore la caractéristique qui sera proposée par défaut lors des jets de dés.
