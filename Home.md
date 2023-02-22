@@ -1,17 +1,5 @@
-#### Table des matières
+# Bienvenue sur le wiki d'Agone
 
-* [Créer une fiche Inspiré](#créer-une-fiche-inspiré)
+Agone est un jeu de rôle français de **Mathieu Gaborit** et **Stéphane Marsan**, édité par **Multisim** en 1999. Il est basé sur la trilogie des _Chroniques des Crépusculaires_, les romans de **Mathieu Gaborit**.
 
-# Créer une fiche Inspiré
-
-Créez un nouvel acteur de type `Inspiré`.
-
-La fiche qui s'ouvre se divise trois parties : 
-* La zone d'entête
-* La zone des aspects et caractéristiques 
-* La zone des onglets
-
-## La zone d'entête
-
-<image entête>
-Cette première zone contient les informations générales sur l'Inspiré. La sélection d'une valeur dans le champ `Peuple` calcule automatiquement les valeurs des champs `TAI` et `Mouvement`. 
+Ce système de jeu pour [Foundry VTT](https://foundryvtt.com/) est en cours de développement.
